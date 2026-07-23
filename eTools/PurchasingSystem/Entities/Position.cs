@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 using Microsoft.EntityFrameworkCore;
 
-namespace PurchasingSystem;
+namespace PurchasingSystem.Entities;
 
 public partial class Position
 {
